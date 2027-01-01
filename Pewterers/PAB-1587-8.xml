@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://raw.githubusercontent.com/LEAF-VRE/schemas/refs/heads/main/reed/out/reed.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/LEAF-VRE/code_snippets/refs/heads/main/CSS/leaf.css"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>REED London Civic 1559-1642</title>
+            <funder>
+               <orgName>Records of Early English Drama (REED)</orgName>
+               <address>
+                  <addrLine>University of Toronto</addrLine>
+                  <addrLine>170 St George Street, Suite 810</addrLine>
+                  <addrLine>Toronto, Ontario, Canada</addrLine>
+                  <addrLine>M5R 2M8</addrLine>
+               </address>
+            </funder>
+            <funder>
+               <orgName>Bucknell University</orgName>
+               <address>
+                  <addrLine>One Dent Drive</addrLine>
+                  <addrLine>Lewisburg, Pennsylvania, United States</addrLine>
+                  <addrLine>17837</addrLine>
+               </address>
+            </funder>
+            <funder>
+               <orgName>The Collaboratory for Writing and Research on Culture (CWRC)</orgName>
+               <address>
+                  <addrLine>University of Guelph</addrLine>
+                  <addrLine>Guelph, Ontario. Canada</addrLine>
+               </address>
+            </funder>
+            <respStmt>
+               <persName>Tracey Hill</persName>
+               <resp>Editor</resp>
+            </respStmt>
+            <respStmt>
+               <persName>Diane K. Jakacki</persName>
+               <resp>Encoder</resp>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <authority>
+               <orgName>Records of Early English Drama (REED)</orgName>
+            </authority>
+            <availability>
+               <licence>Copyright Records of Early English Drama</licence>
+               <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Distributed
+                  under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+                  (CC BY-NC-SA 4.0) licence.</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <p>The REED London Online edition of  Civic London 1559-1642 constitutes a machine-readable publicly-viewable (as yet not peer-reviewed) set of records that will eventually form the published collection.
+               Information on original sources for transcriptions can be accessed via the Document Descriptions.</p>
+         </sourceDesc>
+      </fileDesc>
+     <encodingDesc>
+        <projectDesc>
+           <p>REED London Online is a prototype online collection developing from the Records of
+              Early English Drama (REED) in partnership with the The Collaboratory for Writing and Research on Culture (CWRC) 
+              and supported by Bucknell University. It aims to establish an
+              openly accessible online scholarly and pedagogical resource of London-centric
+              documentary, editorial, and bibliographic materials related to performance, theatre,
+              and music spanning the period 1100-1642. With support from NHPRC-Mellon Planning
+              and Implementation Grants for Digital Edition Publishing Cooperatives (2018-2024) and CANARIE Research Software
+              Program grants, REED London is creating new environments for scholarly presentation
+              of archival materials gathered from legal, ecclesiastical, civic, political, and
+              personal archival sources in and around London. The objective of the REED London
+              project team is to build a stable, extensible publication environment that optimizes
+              access to these compiled materials in ways that respond to scholars’ research
+              interests across disciplines. Consulting with other planning grant recipients will be
+              invaluable to ensuring that REED London’s production and publication environment is
+              in line with standards laid out in the NHPRC-Mellon grant objectives. It is hoped
+              that the progress REED London and CWRC make will also inform the larger dialogue
+              about best practices among funded teams.</p>
+        </projectDesc>
+        <classDecl>
+           <taxonomy>
+              <category  xml:id="record_types">
+                 <catDesc>Record Types</catDesc>
+              </category>
+              <taxonomy>
+                 <category xml:id="LMA">
+                    <catDesc>
+                       <choice>
+                          <abbr>LMA</abbr>
+                          <expan>London Metropolitan Archives</expan>
+                       </choice>
+                    </catDesc>	                  
+                 </category>
+                 <category xml:id="CLC">
+                    <catDesc>
+                       <choice>
+                          <abbr>CLC</abbr>
+                          <expan>City of London Collections</expan>
+                       </choice>
+                    </catDesc>
+                 </category>
+              </taxonomy>
+              <category xml:id="livery_companies">
+                 <catDesc>Livery Companies and organizational structure</catDesc>
+                 <category xml:id="AaBC">
+                    <catDesc>Armourers and Brasiers' Company</catDesc>
+                 </category>
+                 <category xml:id="BakC">
+                    <catDesc>Bakers' Company</catDesc>
+                 </category>
+                 <category xml:id="BlaC">
+                    <catDesc>Blacksmiths' Company</catDesc>
+                 </category>
+                 <category xml:id="BreC">
+                    <catDesc>Brewers' Company</catDesc>
+                 </category>
+                 <category xml:id="BrbC">
+                    <catDesc>Brown Bakers' Company</catDesc>
+                 </category>
+                 <category xml:id="ButC">
+                    <catDesc>Butchers' Company</catDesc>
+                 </category>
+                 <category xml:id="CarC">
+                    <catDesc>Carpenters' Company</catDesc>
+                 </category>
+                 <category xml:id="CorC">
+                    <catDesc>Cordwainers' Company</catDesc>
+                 </category>
+                 <category xml:id="CurC">
+                    <catDesc>Curriers' Company</catDesc>
+                 </category>
+                 <category xml:id="CutC">
+                    <catDesc>Cutlers' Company</catDesc>
+                 </category>
+                 <category xml:id="FisC">
+                    <catDesc>Fishmongers' Company</catDesc>
+                 </category>
+                 <category xml:id="GroC">
+                    <catDesc>Grocers' Company</catDesc>
+                 </category>
+                 <category xml:id="HabC">
+                    <catDesc>Haberdashers' Company</catDesc>
+                 </category>
+                 <category xml:id="JaCC">
+                    <catDesc>Joiners’ and Ceilers’ Company</catDesc>
+                 </category>
+                 <category xml:id="LeaC">
+                    <catDesc>Leathersellers' Company</catDesc>
+                 </category>
+                 <category xml:id="MasC">
+                    <catDesc>Masons' Company</catDesc>
+                 </category>
+                 <category xml:id="MerC">
+                    <catDesc>Merchant Taylors' Company</catDesc>
+                 </category>
+                 <category xml:id="PaSC">
+                    <catDesc>Painter-Stainers' Company</catDesc>
+                 </category>
+                 <category xml:id="PewC">
+                    <catDesc>Pewterers Company</catDesc>
+                 </category>
+                 <category xml:id="PlaC">
+                    <catDesc>Plaisterers' Company</catDesc>
+                 </category>
+                 <category xml:id="PouC">
+                    <catDesc>Poulters' Company</catDesc>
+                 </category>
+                 <category xml:id="SadC">
+                    <catDesc>Saddlers' Company</catDesc>
+                 </category>
+                 <category xml:id="SkiC">
+                    <catDesc>Skinners' Company</catDesc>
+                 </category>
+                 <category xml:id="TaBC">
+                    <catDesc>Tilers and Bricklayers' Company</catDesc>
+                 </category>
+                 <category xml:id="VinC">
+                    <catDesc>Vintners' Company</catDesc>
+                 </category>
+                 <category xml:id="WaxC">
+                    <catDesc>Wax Chandlers' Company</catDesc>
+                 </category>
+                 <category xml:id="WeaC">
+                    <catDesc>Weavers' Company</catDesc>
+                 </category>
+                 <category xml:id="WooC">
+                    <catDesc>Woolmens' Company</catDesc>
+                 </category>
+              </category>              
+           </taxonomy>
+        </classDecl>
+     </encodingDesc>
+     <profileDesc>
+        <langUsage>
+           <language ident="en">English</language>
+           <language ident="la">Latin</language>
+        </langUsage>
+     </profileDesc>
+  </teiHeader>
+   <text corresp="#PewC"><!-- Audit Book 1587-8 -->
+      <body>
+         <div type="record">
+            <!--<head>‘Audit Book’, aka Master’s and Wardens’ audited accounts 1587-8</head>-->
+            <!--<bibl>CLC/L/PE/D/002/MS07086/003; 1572-1663</bibl>-->
+            <div type="entry" xml:lang="en">
+               <pb type="folio" n="137r"/>
+               <head>f 137r <supplied>(1587-8) (Payments)</supplied></head>
+               <gap/>
+               <table>
+                  <row>
+                     <cell>It<ex>e</ex>m payed unto the wardens off the clothworkers for ane
+                        half part offe a barge hyer when M<ex>aste</ex>r sheriffe toke his
+                        othe at Westminster</cell>
+                     <cell>——— xxxix s. iiij d.</cell>
+                  </row>
+                  <gap/>
+                  <row>
+                     <cell>It<ex>e</ex>m payed A reward unto trumpeters at the yeomandries
+                        feast</cell>
+                     <cell>——— v s.</cell>
+                  </row>
+               </table>
+               <gap/>
+            </div>
+         </div>
+      </body>
+   </text>
+</TEI>
